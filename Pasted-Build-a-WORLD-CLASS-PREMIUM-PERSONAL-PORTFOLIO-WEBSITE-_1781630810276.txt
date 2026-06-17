@@ -1,0 +1,364 @@
+Build a WORLD-CLASS PREMIUM PERSONAL PORTFOLIO WEBSITE from scratch.
+
+DO NOT CREATE A SIMPLE PORTFOLIO.
+
+Create a HIGH-END 3D INTERACTIVE PORTFOLIO that looks like it was built by a senior developer working at a top international tech company.
+
+==================================================
+PRIMARY GOAL
+==================================================
+
+The website must instantly impress recruiters, clients, startup founders, and software companies.
+
+The design should feel modern, futuristic, premium, immersive, and professional.
+
+The website should look expensive.
+
+==================================================
+COLOR SYSTEM
+==================================================
+
+Primary Brand Color:
+
+Deep Modern Blue
+
+Examples:
+
+- #2563eb
+- #1d4ed8
+- #3b82f6
+
+Use beautiful blue gradients throughout the website.
+
+No orange.
+
+The entire design should use a premium blue identity.
+
+==================================================
+TECHNOLOGY FREEDOM
+==================================================
+
+Use ANY technology required.
+
+Choose the best possible stack automatically.
+
+Examples:
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- GSAP
+- Three.js
+- React Three Fiber
+- Shadcn UI
+- Lenis Smooth Scroll
+- Modern Animation Libraries
+
+Use whatever is necessary to achieve a world-class result.
+
+==================================================
+DESIGN STYLE
+==================================================
+
+Create a premium futuristic design inspired by:
+
+- Apple
+- Stripe
+- Linear
+- Vercel
+- Framer
+- Raycast
+- Tesla
+- Notion
+
+Mix all inspirations into one unique portfolio.
+
+==================================================
+3D EXPERIENCE
+==================================================
+
+Add premium 3D effects.
+
+Examples:
+
+- Floating 3D objects
+- 3D glowing spheres
+- Animated particles
+- Interactive background
+- Mouse-follow effects
+- Depth effects
+- Premium lighting
+- Floating cards
+- Interactive hero visuals
+
+The website must feel alive.
+
+==================================================
+LOADING SCREEN
+==================================================
+
+Create a premium loading experience.
+
+Features:
+
+- Animated logo reveal
+- Smooth transitions
+- Professional loading animation
+- Progress indicator
+
+==================================================
+NAVBAR
+==================================================
+
+Create a premium floating glass navbar.
+
+Features:
+
+- Sticky
+- Blur effects
+- Active section highlighting
+- Smooth scrolling
+- Mobile menu
+- Professional animation
+
+Menu:
+
+- Home
+- About
+- Skills
+- Projects
+- Experience
+- Contact
+
+==================================================
+HERO SECTION
+==================================================
+
+Create an extraordinary hero section.
+
+LEFT SIDE:
+
+Professional developer introduction.
+
+Display:
+
+Dilkhush Kumar
+
+Frontend Developer
+
+AI Assisted Developer
+
+Web Developer
+
+RIGHT SIDE:
+
+Create a premium 3D visual.
+
+Examples:
+
+- Floating holographic developer workspace
+- Interactive 3D objects
+- Rotating futuristic element
+- Animated technology sphere
+
+Include:
+
+Email:
+d.klive.ai26@gmail.com
+
+Phone:
+8709304727
+
+Buttons:
+
+- View Projects
+- Contact Me
+- Download Resume
+- WhatsApp
+
+WhatsApp Link:
+
+https://wa.me/918709304727
+
+==================================================
+ABOUT SECTION
+==================================================
+
+Premium storytelling layout.
+
+Include:
+
+- Developer journey
+- Goals
+- Learning mindset
+- International work ambitions
+
+Add:
+
+- Animated statistics
+- Experience counters
+- Skill indicators
+
+==================================================
+SKILLS SECTION
+==================================================
+
+Create premium animated skill cards.
+
+Include:
+
+- HTML
+- CSS
+- JavaScript
+- Git
+- GitHub
+- Responsive Design
+- Next.js
+- React
+- Tailwind CSS
+- AI Assisted Development
+
+Add:
+
+- Hover animations
+- Progress indicators
+- Glassmorphism cards
+- Glow effects
+
+==================================================
+PROJECTS SECTION
+==================================================
+
+Create world-class project showcase.
+
+Projects:
+
+1. Zenko Ecommerce Platform
+2. CoreX Fitness Website
+3. Business Landing Page
+
+Requirements:
+
+- Large project cards
+- Premium screenshots
+- Hover previews
+- Live demo buttons
+- GitHub buttons
+- Smooth animations
+- Modern showcase layout
+
+==================================================
+EXPERIENCE SECTION
+==================================================
+
+Create professional timeline.
+
+Include:
+
+- Learning Journey
+- Development Experience
+- Project Milestones
+- Future Goals
+
+==================================================
+CONTACT SECTION
+==================================================
+
+Create premium contact experience.
+
+Include:
+
+Email:
+d.klive.ai26@gmail.com
+
+Phone:
+8709304727
+
+WhatsApp:
++918709304727
+
+Features:
+
+- Contact cards
+- Animated form
+- Professional UI
+- Validation
+
+==================================================
+WHATSAPP FEATURE
+==================================================
+
+Create floating WhatsApp button.
+
+Requirements:
+
+- Fully functional
+- Mobile responsive
+- Desktop responsive
+- Premium animation
+
+==================================================
+ANIMATIONS
+==================================================
+
+Use advanced animations everywhere.
+
+Examples:
+
+- GSAP animations
+- Framer Motion transitions
+- Scroll reveals
+- Floating effects
+- Mouse interactions
+- Smooth page transitions
+- Magnetic buttons
+- Parallax effects
+
+==================================================
+RESPONSIVENESS
+==================================================
+
+Perfect on:
+
+- Mobile
+- Tablet
+- Laptop
+- Desktop
+- Ultra-wide displays
+
+==================================================
+PERFORMANCE
+==================================================
+
+Requirements:
+
+- Fast loading
+- SEO optimized
+- Production ready
+- Clean code
+- Modern architecture
+
+==================================================
+FINAL REQUIREMENTS
+==================================================
+
+Generate the COMPLETE project.
+
+Create:
+
+- All pages
+- All components
+- All styles
+- All animations
+- All assets structure
+- All configuration files
+
+Make it look like a portfolio worth $10,000+.
+
+Do not create a basic portfolio.
+
+Create something that feels like a premium software product and showcases senior-level design quality.
+
+Output the complete project structure and all required files.

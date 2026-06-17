@@ -1,0 +1,82 @@
+Upgrade the entire portfolio website to a world-class premium developer portfolio.
+
+Requirements:
+
+1. Navigation Bar
+- Move all nav menu items to the center.
+- Perfect alignment on desktop and mobile.
+- Premium glassmorphism navbar.
+- Smooth active section indicator.
+
+2. Projects Section
+- Replace placeholder projects with real project showcase cards.
+- Add large project images.
+- Add Live Demo and GitHub buttons.
+
+Use this live project:
+
+CoreX Fitness
+Live URL:
+https://corex-fitness-website.vercel.app/
+
+For remaining projects, use high-quality professional demo projects with realistic screenshots.
+
+3. Hero Section
+- Upgrade the existing 3D visual.
+- Make it feel like a premium SaaS website.
+- Add floating particles.
+- Mouse interaction.
+- Smooth 3D movement.
+- Premium lighting effects.
+
+4. Entire Website Upgrade
+- Every card should have premium hover effects.
+- Add magnetic buttons.
+- Add smooth transitions.
+- Add premium shadows.
+- Add depth effects.
+- Add floating animations.
+- Add micro interactions.
+
+5. 3D Experience
+- Add Three.js / React Three Fiber effects wherever suitable.
+- Floating 3D objects.
+- Interactive background.
+- Premium modern effects.
+
+6. Content Expansion
+- Fill the website with rich professional content.
+- Add:
+  - Experience Section
+  - Services Section
+  - Tech Stack Section
+  - Achievement Section
+  - Testimonials Section
+  - FAQ Section
+  - Contact Section
+  - Statistics Section
+  - Project Details Section
+
+7. Premium Feel
+- Website should feel like a $10,000+ portfolio.
+- Similar quality level to:
+  - Apple
+  - Stripe
+  - Linear
+  - Framer
+  - Vercel
+
+8. Animations
+- GSAP animations
+- Framer Motion animations
+- Scroll reveals
+- Smooth page transitions
+- Parallax effects
+- Smooth hover effects
+
+9. Responsiveness
+- Perfect on mobile, tablet, laptop and desktop.
+- No broken layouts.
+
+10. Final Goal
+Transform the portfolio into a feature-rich, highly interactive, premium 3D developer website with modern UI/UX, powerful animations, professional project showcases and excellent user experience.
